@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>فروشگاه بهکام</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin:0;
+    font-family: 'Vazirmatn', sans-serif;
+    direction: rtl;
+    background:#f5f5f5;
+}
+
+header {
+    background:white;
+    padding:15px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+    font-size:24px;
+    font-weight:bold;
+}
+
+.search {
+    width:300px;
+    padding:8px;
+    border-radius:20px;
+    border:1px solid #ccc;
+}
+
+.banner {
+    margin:20px;
+    height:250px;
+    border-radius:15px;
+    background:linear-gradient(to right, #ff4b2b, #ff416c);
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+}
+
+.categories {
+    display:flex;
+    justify-content:center;
+    margin:20px;
+    gap:25px;
+}
+
+.cat {
+    text-align:center;
+}
+
+.cat img {
+    width:70px;
+    height:70px;
+    border-radius:50%;
+}
+
+.products {
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.product {
+    background:white;
+    width:220px;
+    margin:10px;
+    padding:10px;
+    border-radius:12px;
+    position:relative;
+}
+
+.discount {
+    position:absolute;
+    top:10px;
+    right:10px;
+    background:red;
+    color:white;
+    padding:5px 8px;
+    border-radius:6px;
+    font-size:12px;
+}
+
+.product img {
+    width:100%;
+    border-radius:10px;
+}
+
+.price {
+    color:green;
+    font-weight:bold;
+}
+
+.old {
+    text-decoration:line-through;
+    color:#999;
+    font-size:12px;
+}
+
+button {
+    width:100%;
+    padding:8px;
+    background:black;
+    color:white;
+    border:none;
+    border-radius:8px;
+    margin-top:10px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">فروشگاه بهکام</div>
+<input class="search" placeholder="جستجو کنید...">
+</header>
+
+<div class="banner">
+🔥 فروش ویژه تا ۵۰٪ تخفیف
+</div>
+
+<div class="categories">
+<div class="cat">
+<img src="https://picsum.photos/100?1">
+<p>تی‌شرت</p>
+</div>
+<div class="cat">
+<img src="https://picsum.photos/100?2">
+<p>شلوار</p>
+</div>
+<div class="cat">
+<img src="https://picsum.photos/100?3">
+<p>کفش</p>
+</div>
+<div class="cat">
+<img src="https://picsum.photos/100?4">
+<p>کیف</p>
+</div>
+</div>
+
+<div class="products">
+
+<div class="product">
+<div class="discount">30%</div>
+<img src="https://picsum.photos/300?5">
+<h3>شلوار جین مردانه</h3>
+<p class="price">۳۵۰,۰۰۰ تومان</p>
+<p class="old">۵۰۰,۰۰۰</p>
+<button>خرید</button>
+</div>
+
+<div class="product">
+<div class="discount">20%</div>
+<img src="https://picsum.photos/300?6">
+<h3>هودی اسپرت</h3>
+<p class="price">۶۴۰,۰۰۰ تومان</p>
+<p class="old">۸۰۰,۰۰۰</p>
+<button>خرید</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/300?7">
+<h3>تی‌شرت ساده</h3>
+<p class="price">۲۹۰,۰۰۰ تومان</p>
+<button>خرید</button>
+</div>
+
+</div>
+
+</body>
+</html>
